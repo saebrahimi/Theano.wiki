@@ -2,6 +2,7 @@ Welcome to the Theano wiki!
 
 Items of interest:
 
+* [Notes]
 * [Cookbook](wiki/Cookbook)
 * [Related projects](https://github.com/Theano/Theano/wiki/Related-projects)
 * [Windows Installation](wiki/WindowsInstallation)
